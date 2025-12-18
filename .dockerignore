@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.local
+.env.*.local
+docker-compose.yml
+Dockerfile
+README.md
+.vscode
+.idea
+*.log
+node_modules
+vendor
